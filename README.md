@@ -1,6 +1,6 @@
 Latest Version
 --------------
-##### _June 2, 2026_ - [v2.6.3](https://github.com/devtodev-analytics/ios-sdk-2.0/releases/latest)
+##### _October 2, 2026_ - [v2.6.4](https://github.com/devtodev-analytics/ios-sdk-2.0/releases/latest)
 
 
 Installation

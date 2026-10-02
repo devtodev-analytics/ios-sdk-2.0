@@ -2,9 +2,9 @@
 
 import PackageDescription
 
-let releaseVersion = "2.6.3"
-let analyticsChecksum = "32f5dd4337230e7615b281d86080ebf8604c67d60938e6f1c6c621d94abb6c95"
-let messagingChecksum = "f77ec7193b27cf990c9d8e6c81416300ac20b777d99f232e17fa183c47f84305"
+let releaseVersion = "2.6.4"
+let analyticsChecksum = "2fc46c0628c898a75d44c96236f8338a6469d2aba700550a9ccb9d8d96231045"
+let messagingChecksum = "e7bedf71ee94dfa87a55d02bbd3dae45031448bddc53801b7d2565e5fe613237"
 
 let releaseBase = "https://github.com/devtodev-analytics/ios-sdk-2.0/releases/download/v\(releaseVersion)"
 
